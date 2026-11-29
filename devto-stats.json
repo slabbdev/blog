@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-28T09:31:27Z",
+ "generated_at": "2026-11-29T09:31:19Z",
  "totals": {
-  "views": 14507,
+  "views": 14710,
   "reactions": 502
  },
  "articles": {
@@ -38,11 +38,11 @@
    "reactions": 14
   },
   "pip-install-could-have-been-hijacked-i-tested-every-trust-store-on-my-mac-against-the-compromised-e8f": {
-   "views": 137,
+   "views": 147,
    "reactions": 12
   },
   "a-trojanized-claude-code-extension-plants-an-ssh-backdoor-the-7-point-audit-for-your-machine-23cj": {
-   "views": 271,
+   "views": 293,
    "reactions": 17
   },
   "your-macs-git-cloned-a-fake-githubcom-without-a-warning-apple-emudhra-act-three-3e9k": {
@@ -50,19 +50,19 @@
    "reactions": 12
   },
   "your-pdf-says-aes-256-the-key-had-9-bits-of-entropy-cdg": {
-   "views": 225,
+   "views": 235,
    "reactions": 11
   },
   "a-16-year-old-buffer-overflow-boots-before-your-defenses-cve-2026-97631-in-edk-iis-pxe-driver-412i": {
-   "views": 43,
+   "views": 53,
    "reactions": 11
   },
   "155-responses-leaked-between-ai-customers-the-glm-53-kv-cache-bug-and-the-canary-test-for-your-59n8": {
-   "views": 124,
+   "views": 144,
    "reactions": 9
   },
   "jetbrains-open-sourced-an-agentic-ide-where-agents-never-touch-your-checkout-22hc": {
-   "views": 540,
+   "views": 550,
    "reactions": 21
   },
   "gheist-13500-secret-dumping-workflows-planted-with-stolen-github-tokens-audit-yours-in-5-minutes-299f": {
@@ -70,7 +70,7 @@
    "reactions": 8
   },
   "the-breaking-unpatched-php-rce-that-wasnt-what-cve-2026-115560-actually-requires-2ema": {
-   "views": 228,
+   "views": 248,
    "reactions": 6
   },
   "agents-should-never-hold-your-api-keys-nvidia-just-open-sourced-the-runtime-that-enforces-it-3jm4": {
@@ -114,7 +114,7 @@
    "reactions": 11
   },
   "five-witnesses-and-two-rirs-the-cas-just-discovered-custody-4aie": {
-   "views": 88,
+   "views": 98,
    "reactions": 9
   },
   "i-put-a-logging-proxy-in-front-of-an-llm-client-heres-what-it-emitted-5dii": {
@@ -134,11 +134,11 @@
    "reactions": 9
   },
   "nine-years-a-ps5-pico-and-100-nanoseconds-the-xbox-verification-glitch-15oi": {
-   "views": 92,
+   "views": 102,
    "reactions": 8
   },
   "the-11-year-old-premise-inside-rusts-memory-safety-proof-4804": {
-   "views": 96,
+   "views": 106,
    "reactions": 5
   },
   "the-authority-ladder-five-rungs-down-four-premises-standing-4p5f": {
@@ -158,7 +158,7 @@
    "reactions": 1
   },
   "a-hash-chain-proves-the-ordering-four-attacks-prove-its-not-enough-59oe": {
-   "views": 376,
+   "views": 377,
    "reactions": 20
   },
   "someone-anchored-339-billion-web-pages-to-bitcoin-heres-how-it-works-2hm5": {
@@ -166,7 +166,7 @@
    "reactions": 7
   },
   "one-unescaped-semicolon-was-enough-to-steal-telegram-accounts-5gja": {
-   "views": 306,
+   "views": 316,
    "reactions": 9
   },
   "docker-just-shipped-the-agent-wall-i-wanted-its-off-by-default-f18": {
@@ -190,23 +190,23 @@
    "reactions": 5
   },
   "the-status-page-was-green-while-apps-crashed-the-postmortem-explains-why-5am3": {
-   "views": 137,
+   "views": 147,
    "reactions": 5
   },
   "i-attack-tested-my-agents-seatbelt-heres-what-survived-15mj": {
-   "views": 17,
+   "views": 27,
    "reactions": 6
   },
   "594-kb-to-orbit-a-browser-for-ai-agents-with-no-chromium-attached-1odg": {
-   "views": 163,
+   "views": 173,
    "reactions": 8
   },
   "always-on-agents-arrived-this-week-heres-the-gate-for-what-they-read-1m14": {
-   "views": 83,
+   "views": 93,
    "reactions": 1
   },
   "the-ai-act-went-live-two-months-ago-your-agents-logs-are-still-editable-46dn": {
-   "views": 210,
+   "views": 220,
    "reactions": 7
   },
   "tinyjs-app-studio-the-gui-to-wrap-any-website-or-js-project-into-a-6-mb-desktop-app-no-1b1e": {
@@ -222,7 +222,7 @@
    "reactions": 5
   },
   "i-built-the-flight-data-recorder-for-ai-agents-38f6": {
-   "views": 146,
+   "views": 156,
    "reactions": 6
   }
  }
