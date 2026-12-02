@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T09:38:22Z",
+ "generated_at": "2026-12-02T09:38:44Z",
  "totals": {
-  "views": 14724,
+  "views": 14734,
   "reactions": 502
  },
  "articles": {
@@ -26,7 +26,7 @@
    "reactions": 8
   },
   "claude-code-was-mailing-your-email-address-to-every-website-it-visited-the-user-agent-leak-the-12k6": {
-   "views": 255,
+   "views": 265,
    "reactions": 17
   },
   "postman-silently-installed-itself-into-claude-code-and-codex-the-log-lines-the-self-approving-16dc": {
