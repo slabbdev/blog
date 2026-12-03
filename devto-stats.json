@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T09:38:44Z",
+ "generated_at": "2026-12-03T09:39:00Z",
  "totals": {
-  "views": 14734,
+  "views": 14774,
   "reactions": 502
  },
  "articles": {
@@ -10,7 +10,7 @@
    "reactions": 8
   },
   "4-sql-statements-and-a-segfault-inside-postgresqls-22-year-old-type-confusion-cve-2026-6460-1ggm": {
-   "views": 108,
+   "views": 118,
    "reactions": 11
   },
   "apache-httpd-shipped-a-critical-http2-rce-yesterday-and-one-of-the-finders-was-a-machine-5jj": {
@@ -130,7 +130,7 @@
    "reactions": 8
   },
   "ten-findings-ten-answers-publishing-the-audit-of-our-own-black-box-1d29": {
-   "views": 151,
+   "views": 161,
    "reactions": 9
   },
   "nine-years-a-ps5-pico-and-100-nanoseconds-the-xbox-verification-glitch-15oi": {
@@ -146,7 +146,7 @@
    "reactions": 6
   },
   "every-no-ai-contributions-policy-is-a-level-0-control-1a99": {
-   "views": 97,
+   "views": 107,
    "reactions": 11
   },
   "one-quoted-tilde-in-your-bashrc-is-an-attacker-controlled-path-entry-5hc8": {
@@ -190,7 +190,7 @@
    "reactions": 5
   },
   "the-status-page-was-green-while-apps-crashed-the-postmortem-explains-why-5am3": {
-   "views": 147,
+   "views": 157,
    "reactions": 5
   },
   "i-attack-tested-my-agents-seatbelt-heres-what-survived-15mj": {
