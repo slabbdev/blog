@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T09:39:00Z",
+ "generated_at": "2026-12-04T09:31:37Z",
  "totals": {
-  "views": 14774,
+  "views": 14814,
   "reactions": 502
  },
  "articles": {
@@ -70,7 +70,7 @@
    "reactions": 8
   },
   "the-breaking-unpatched-php-rce-that-wasnt-what-cve-2026-115560-actually-requires-2ema": {
-   "views": 248,
+   "views": 258,
    "reactions": 6
   },
   "agents-should-never-hold-your-api-keys-nvidia-just-open-sourced-the-runtime-that-enforces-it-3jm4": {
@@ -82,7 +82,7 @@
    "reactions": 8
   },
   "a-ca-private-key-was-the-number-4-your-curl-still-trusts-it-cve-2026-111943-45o4": {
-   "views": 2613,
+   "views": 2623,
    "reactions": 8
   },
   "php2shell-two-critical-rces-in-php-core-lab-demo-and-how-to-fix-cve-2026-109618-and-2ieb": {
@@ -138,7 +138,7 @@
    "reactions": 8
   },
   "the-11-year-old-premise-inside-rusts-memory-safety-proof-4804": {
-   "views": 106,
+   "views": 116,
    "reactions": 5
   },
   "the-authority-ladder-five-rungs-down-four-premises-standing-4p5f": {
@@ -182,7 +182,7 @@
    "reactions": 5
   },
   "the-internets-root-key-rotates-in-five-days-your-resolver-may-not-be-ready-3j8e": {
-   "views": 104,
+   "views": 114,
    "reactions": 6
   },
   "she-used-claude-as-a-diary-the-terms-of-service-are-now-part-of-the-charge-134o": {
