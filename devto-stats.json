@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T09:31:27Z",
+ "generated_at": "2026-12-06T09:31:20Z",
  "totals": {
-  "views": 14854,
+  "views": 14884,
   "reactions": 502
  },
  "articles": {
@@ -22,7 +22,7 @@
    "reactions": 8
   },
   "chatgpt-desktop-forwards-your-ssh-agent-to-the-machines-its-agent-runs-on-your-keys-its-repos-359h": {
-   "views": 90,
+   "views": 100,
    "reactions": 8
   },
   "claude-code-was-mailing-your-email-address-to-every-website-it-visited-the-user-agent-leak-the-12k6": {
@@ -82,7 +82,7 @@
    "reactions": 8
   },
   "a-ca-private-key-was-the-number-4-your-curl-still-trusts-it-cve-2026-111943-45o4": {
-   "views": 2643,
+   "views": 2653,
    "reactions": 8
   },
   "php2shell-two-critical-rces-in-php-core-lab-demo-and-how-to-fix-cve-2026-109618-and-2ieb": {
@@ -106,7 +106,7 @@
    "reactions": 5
   },
   "the-quietest-backdoor-runs-on-your-own-gpu-5ggb": {
-   "views": 73,
+   "views": 83,
    "reactions": 7
   },
   "opencode-lost-the-keys-that-lived-in-its-cloud-the-ones-on-disk-were-fine-238g": {
