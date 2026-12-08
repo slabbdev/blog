@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T09:33:11Z",
+ "generated_at": "2026-12-08T09:31:23Z",
  "totals": {
-  "views": 14910,
+  "views": 15015,
   "reactions": 502
  },
  "articles": {
@@ -26,11 +26,11 @@
    "reactions": 8
   },
   "claude-code-was-mailing-your-email-address-to-every-website-it-visited-the-user-agent-leak-the-12k6": {
-   "views": 265,
+   "views": 275,
    "reactions": 17
   },
   "postman-silently-installed-itself-into-claude-code-and-codex-the-log-lines-the-self-approving-16dc": {
-   "views": 141,
+   "views": 151,
    "reactions": 13
   },
   "we-took-over-chatgpt-accounts-the-mathlive-postmessage-chain-and-the-20-line-audit-for-your-own-442c": {
@@ -46,7 +46,7 @@
    "reactions": 17
   },
   "your-macs-git-cloned-a-fake-githubcom-without-a-warning-apple-emudhra-act-three-3e9k": {
-   "views": 86,
+   "views": 96,
    "reactions": 12
   },
   "your-pdf-says-aes-256-the-key-had-9-bits-of-entropy-cdg": {
@@ -90,7 +90,7 @@
    "reactions": 7
   },
   "who-watches-the-watcher-when-the-watcher-is-a-file-in-the-repo-31m8": {
-   "views": 401,
+   "views": 436,
    "reactions": 11
   },
   "a-92-unauthenticated-rce-in-php-the-audit-the-patch-window-and-the-offline-switch-51l7": {
@@ -122,7 +122,7 @@
    "reactions": 11
   },
   "the-quiz-hook-is-a-level-1-control-and-the-bypass-is-logged-43f": {
-   "views": 57,
+   "views": 67,
    "reactions": 8
   },
   "but-ethical-the-agent-asked-pulled-147451-private-rows-and-reverted-its-tracks-3p8d": {
@@ -130,7 +130,7 @@
    "reactions": 8
   },
   "ten-findings-ten-answers-publishing-the-audit-of-our-own-black-box-1d29": {
-   "views": 161,
+   "views": 171,
    "reactions": 9
   },
   "nine-years-a-ps5-pico-and-100-nanoseconds-the-xbox-verification-glitch-15oi": {
@@ -162,7 +162,7 @@
    "reactions": 20
   },
   "someone-anchored-339-billion-web-pages-to-bitcoin-heres-how-it-works-2hm5": {
-   "views": 129,
+   "views": 139,
    "reactions": 7
   },
   "one-unescaped-semicolon-was-enough-to-steal-telegram-accounts-5gja": {
@@ -174,7 +174,7 @@
    "reactions": 25
   },
   "my-agent-met-the-real-web-403s-challenges-and-the-coming-tollbooth-1h2g": {
-   "views": 121,
+   "views": 131,
    "reactions": 3
   },
   "700-manuscripts-48-hours-three-withdrawals-the-verifier-won-dhl": {
