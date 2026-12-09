@@ -1,13 +1,13 @@
 {
  "site": "blog.slabb.dev",
  "format": "seal v1 — SHA-256 chain + Ed25519",
- "built_at": "2026-11-16T11:48:03+00:00",
+ "built_at": "2026-12-09T14:44:36+00:00",
  "genesis": "blog-slabb-dev-genesis",
  "files": [
   {
    "name": "INDEX.md",
-   "sha256": "ccdd23f1f4adba6db1ef709b8a2a9a649f985092f5efb145cf0fd40d42ae62a6",
-   "bytes": 4719
+   "sha256": "8af4f76a388b16b29e277a3b8d73adc0dac3b48a5959f1a552b6dfcf62877aa2",
+   "bytes": 4818
   },
   {
    "name": "article.html",
@@ -263,6 +263,16 @@
    "name": "posts/i-built-the-flight-data-recorder-for-ai-agents.fr.md",
    "sha256": "8d5e128e62db23848f8de57cf4a0f96f53310b74cd93fa59d9f2c6f3531bea49",
    "bytes": 12809
+  },
+  {
+   "name": "posts/microsoft-confirmed-exploitation-of-an-exchange-owa-zero-day-with-no-patch-the-audit-you-run-bid.en.md",
+   "sha256": "f193ce4b0a690f825b936e8f758ea61e1860a5882f5bbdf8955d35d7e8cbb29a",
+   "bytes": 8947
+  },
+  {
+   "name": "posts/microsoft-confirmed-exploitation-of-an-exchange-owa-zero-day-with-no-patch-the-audit-you-run-bid.fr.md",
+   "sha256": "1aa9561d76bca1e6783febd999476b33338014eb909d2c63ca3e339c82e87548",
+   "bytes": 9926
   },
   {
    "name": "posts/mistrals-timestral-is-1-by-0003-mase-i-ran-it-the-model-was-not-the-variable-1bf8.devto.md",
@@ -646,12 +656,12 @@
   },
   {
    "name": "rss.xml",
-   "sha256": "ccc0889ed3888189e77734b8aacce9d835ca45b573afad2a16fe8805f2685f8f",
-   "bytes": 38255
+   "sha256": "6200e37388feb7c9beeec0936de3898e71d826b91b71c8022f88bb7dff834f28",
+   "bytes": 39159
   }
  ],
- "head": "31a9d111d46335c8b4749bc14c995f213fb8e4db757d56fa48f4cfb66ba628b6",
- "sig": "fQoIsFf19A9KGMCISlZzNP7dRhXcOD1ZKzF2bHn7fe7muldHVebEAfX62pIVCWwmFMp7QbvLycv2nyXIUejaBg==",
+ "head": "5c2d14ae0f266cac607e40089ca2cf82a3a35079abb02cfcd2744861d8bfcb33",
+ "sig": "u7CPyq9FTEKjgBS2ac4psaL+B9G+e9Hsow2cglsEqOnEOKDRieBsldI+WPUMMkMPamOkaICwHUEJv1tzHm8fAg==",
  "pubkey": "khRlqzmV5e0gTEz4PXDbUG9stn5kTiTLK6zzo+pAUcY=",
  "fingerprint": "sha256:64cba499e2568c97"
 }
