@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-10T09:35:57Z",
+ "generated_at": "2026-12-11T09:35:16Z",
  "totals": {
-  "views": 15038,
-  "reactions": 509
+  "views": 15070,
+  "reactions": 510
  },
  "articles": {
   "microsoft-confirmed-exploitation-of-an-exchange-owa-zero-day-with-no-patch-the-audit-you-run-bid": {
-   "views": 13,
-   "reactions": 7
+   "views": 14,
+   "reactions": 8
   },
   "the-internet-dependent-mattress-has-a-recovery-mode-rooting-the-eight-sleep-pod-3-with-a-gnu-tar-3hi4": {
-   "views": 230,
+   "views": 240,
    "reactions": 8
   },
   "4-sql-statements-and-a-segfault-inside-postgresqls-22-year-old-type-confusion-cve-2026-6460-1ggm": {
@@ -58,7 +58,7 @@
    "reactions": 11
   },
   "a-16-year-old-buffer-overflow-boots-before-your-defenses-cve-2026-97631-in-edk-iis-pxe-driver-412i": {
-   "views": 53,
+   "views": 63,
    "reactions": 11
   },
   "155-responses-leaked-between-ai-customers-the-glm-53-kv-cache-bug-and-the-canary-test-for-your-59n8": {
@@ -138,7 +138,7 @@
    "reactions": 9
   },
   "nine-years-a-ps5-pico-and-100-nanoseconds-the-xbox-verification-glitch-15oi": {
-   "views": 102,
+   "views": 103,
    "reactions": 8
   },
   "the-11-year-old-premise-inside-rusts-memory-safety-proof-4804": {
@@ -170,7 +170,7 @@
    "reactions": 7
   },
   "one-unescaped-semicolon-was-enough-to-steal-telegram-accounts-5gja": {
-   "views": 316,
+   "views": 326,
    "reactions": 9
   },
   "docker-just-shipped-the-agent-wall-i-wanted-its-off-by-default-f18": {
