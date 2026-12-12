@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T09:35:16Z",
+ "generated_at": "2026-12-12T09:32:37Z",
  "totals": {
-  "views": 15070,
+  "views": 15100,
   "reactions": 510
  },
  "articles": {
@@ -78,11 +78,11 @@
    "reactions": 6
   },
   "agents-should-never-hold-your-api-keys-nvidia-just-open-sourced-the-runtime-that-enforces-it-3jm4": {
-   "views": 984,
+   "views": 994,
    "reactions": 34
   },
   "the-ca-whose-private-key-was-the-number-4-just-quit-the-certificate-business-18ba": {
-   "views": 2081,
+   "views": 2091,
    "reactions": 8
   },
   "a-ca-private-key-was-the-number-4-your-curl-still-trusts-it-cve-2026-111943-45o4": {
@@ -138,7 +138,7 @@
    "reactions": 9
   },
   "nine-years-a-ps5-pico-and-100-nanoseconds-the-xbox-verification-glitch-15oi": {
-   "views": 103,
+   "views": 113,
    "reactions": 8
   },
   "the-11-year-old-premise-inside-rusts-memory-safety-proof-4804": {
