@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T09:32:37Z",
+ "generated_at": "2026-12-13T09:33:04Z",
  "totals": {
-  "views": 15100,
+  "views": 15121,
   "reactions": 510
  },
  "articles": {
@@ -14,11 +14,11 @@
    "reactions": 8
   },
   "4-sql-statements-and-a-segfault-inside-postgresqls-22-year-old-type-confusion-cve-2026-6460-1ggm": {
-   "views": 118,
+   "views": 128,
    "reactions": 11
   },
   "apache-httpd-shipped-a-critical-http2-rce-yesterday-and-one-of-the-finders-was-a-machine-5jj": {
-   "views": 57,
+   "views": 67,
    "reactions": 7
   },
   "38000-ai-found-vulnerabilities-217-fixed-auditing-glasswing-anthropics-bug-discovery-machine-k65": {
@@ -214,7 +214,7 @@
    "reactions": 7
   },
   "tinyjs-app-studio-the-gui-to-wrap-any-website-or-js-project-into-a-6-mb-desktop-app-no-1b1e": {
-   "views": 63,
+   "views": 64,
    "reactions": 5
   },
   "zerojour-the-press-edition-a-newspaper-that-prints-itself-from-structured-content-where-the-2734": {
