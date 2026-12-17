@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T09:30:51Z",
+ "generated_at": "2026-12-17T09:31:23Z",
  "totals": {
-  "views": 15151,
+  "views": 15221,
   "reactions": 510
  },
  "articles": {
@@ -50,7 +50,7 @@
    "reactions": 17
   },
   "your-macs-git-cloned-a-fake-githubcom-without-a-warning-apple-emudhra-act-three-3e9k": {
-   "views": 96,
+   "views": 106,
    "reactions": 12
   },
   "your-pdf-says-aes-256-the-key-had-9-bits-of-entropy-cdg": {
@@ -58,7 +58,7 @@
    "reactions": 11
   },
   "a-16-year-old-buffer-overflow-boots-before-your-defenses-cve-2026-97631-in-edk-iis-pxe-driver-412i": {
-   "views": 63,
+   "views": 73,
    "reactions": 11
   },
   "155-responses-leaked-between-ai-customers-the-glm-53-kv-cache-bug-and-the-canary-test-for-your-59n8": {
@@ -150,7 +150,7 @@
    "reactions": 6
   },
   "every-no-ai-contributions-policy-is-a-level-0-control-1a99": {
-   "views": 107,
+   "views": 117,
    "reactions": 11
   },
   "one-quoted-tilde-in-your-bashrc-is-an-attacker-controlled-path-entry-5hc8": {
@@ -170,7 +170,7 @@
    "reactions": 7
   },
   "one-unescaped-semicolon-was-enough-to-steal-telegram-accounts-5gja": {
-   "views": 326,
+   "views": 366,
    "reactions": 9
   },
   "docker-just-shipped-the-agent-wall-i-wanted-its-off-by-default-f18": {
