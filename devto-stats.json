@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T09:31:22Z",
+ "generated_at": "2026-12-20T09:31:30Z",
  "totals": {
-  "views": 15231,
+  "views": 15251,
   "reactions": 510
  },
  "articles": {
@@ -62,7 +62,7 @@
    "reactions": 11
   },
   "155-responses-leaked-between-ai-customers-the-glm-53-kv-cache-bug-and-the-canary-test-for-your-59n8": {
-   "views": 144,
+   "views": 154,
    "reactions": 9
   },
   "jetbrains-open-sourced-an-agentic-ide-where-agents-never-touch-your-checkout-22hc": {
@@ -110,7 +110,7 @@
    "reactions": 5
   },
   "the-quietest-backdoor-runs-on-your-own-gpu-5ggb": {
-   "views": 93,
+   "views": 103,
    "reactions": 7
   },
   "opencode-lost-the-keys-that-lived-in-its-cloud-the-ones-on-disk-were-fine-238g": {
